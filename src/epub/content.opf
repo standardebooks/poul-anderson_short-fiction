@@ -31,72 +31,72 @@
 		<dc:title id="title">Short Fiction</dc:title>
 		<meta property="file-as" refines="#title">Short Fiction</meta>
 		<dc:subject id="subject-1">Science fiction</dc:subject>
-		<dc:subject id="subject-2">Short stories</dc:subject>
-		<dc:subject id="subject-3">Mars (Planet)--Fiction</dc:subject>
-		<dc:subject id="subject-4">Spy stories</dc:subject>
-		<dc:subject id="subject-5">Revolutionaries--Fiction</dc:subject>
-		<dc:subject id="subject-6">Man-woman relationships--Fiction</dc:subject>
-		<dc:subject id="subject-7">Inventors--Fiction</dc:subject>
-		<dc:subject id="subject-8">Massachusetts--Fiction</dc:subject>
-		<dc:subject id="subject-9">Husband and wife--Fiction</dc:subject>
-		<dc:subject id="subject-10">Social change--Fiction</dc:subject>
-		<dc:subject id="subject-11">Scientists--Fiction</dc:subject>
-		<dc:subject id="subject-12">Triton (Satellite)--Fiction</dc:subject>
-		<dc:subject id="subject-13">Journalists--Fiction</dc:subject>
-		<dc:subject id="subject-14">Longevity--Fiction</dc:subject>
-		<dc:subject id="subject-15">Immortality--Fiction</dc:subject>
-		<dc:subject id="subject-16">Fantasy fiction</dc:subject>
-		<dc:subject id="subject-17">Swindlers and swindling--Fiction</dc:subject>
-		<dc:subject id="subject-18">Martians--Fiction</dc:subject>
-		<dc:subject id="subject-19">Psychological fiction</dc:subject>
-		<dc:subject id="subject-20">Life on other planets--Fiction</dc:subject>
-		<dc:subject id="subject-21">Space colonies--Fiction</dc:subject>
-		<dc:subject id="subject-22">Moon--Fiction</dc:subject>
-		<dc:subject id="subject-23">Adventure Stories</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85118629</meta>
+		<dc:subject id="subject-2">Short stories</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85121813</meta>
+		<dc:subject id="subject-3">Mars (Planet)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008115817</meta>
+		<dc:subject id="subject-4">Spy stories</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85127066</meta>
+		<dc:subject id="subject-5">Revolutionaries--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008110331</meta>
+		<dc:subject id="subject-6">Man-woman relationships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008107175</meta>
+		<dc:subject id="subject-7">Inventors--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008104658</meta>
+		<dc:subject id="subject-8">Massachusetts--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008107222</meta>
+		<dc:subject id="subject-9">Husband and wife--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2009126689</meta>
+		<dc:subject id="subject-10">Social change--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2010113466</meta>
+		<dc:subject id="subject-11">Scientists--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">sh2008111358</meta>
+		<dc:subject id="subject-12">Triton (Satellite)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-12">LCSH</meta>
 		<meta property="term" refines="#subject-12">Unknown</meta>
+		<dc:subject id="subject-13">Journalists--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-13">LCSH</meta>
 		<meta property="term" refines="#subject-13">sh2008106063</meta>
+		<dc:subject id="subject-14">Longevity--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-14">LCSH</meta>
 		<meta property="term" refines="#subject-14">Unknown</meta>
+		<dc:subject id="subject-15">Immortality--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-15">LCSH</meta>
 		<meta property="term" refines="#subject-15">sh2009126786</meta>
+		<dc:subject id="subject-16">Fantasy fiction</dc:subject>
 		<meta property="authority" refines="#subject-16">LCSH</meta>
 		<meta property="term" refines="#subject-16">sh85047114</meta>
+		<dc:subject id="subject-17">Swindlers and swindling--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-17">LCSH</meta>
 		<meta property="term" refines="#subject-17">sh2008111401</meta>
+		<dc:subject id="subject-18">Martians--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-18">LCSH</meta>
 		<meta property="term" refines="#subject-18">Unknown</meta>
+		<dc:subject id="subject-19">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-19">LCSH</meta>
 		<meta property="term" refines="#subject-19">sh85108438</meta>
+		<dc:subject id="subject-20">Life on other planets--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-20">LCSH</meta>
 		<meta property="term" refines="#subject-20">sh2008106912</meta>
+		<dc:subject id="subject-21">Space colonies--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-21">LCSH</meta>
 		<meta property="term" refines="#subject-21">sh2008111729</meta>
+		<dc:subject id="subject-22">Moon--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-22">LCSH</meta>
 		<meta property="term" refines="#subject-22">sh2008107821</meta>
+		<dc:subject id="subject-23">Adventure Stories</dc:subject>
 		<meta property="authority" refines="#subject-23">LCSH</meta>
 		<meta property="term" refines="#subject-23">sh85001072</meta>
 		<meta property="schema:genre">Science Fiction</meta>
